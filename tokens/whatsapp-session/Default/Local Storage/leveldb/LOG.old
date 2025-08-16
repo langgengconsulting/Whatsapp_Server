@@ -1,0 +1,18 @@
+2025/08/15-18:09:36.514 462c Reusing MANIFEST D:\Development project langgeng\wa sender\whatsapp-server\tokens\whatsapp-session\Default\Local Storage\leveldb/MANIFEST-000001
+2025/08/15-18:09:36.521 462c Recovering log #107
+2025/08/15-18:09:36.523 462c Reusing old log D:\Development project langgeng\wa sender\whatsapp-server\tokens\whatsapp-session\Default\Local Storage\leveldb/000107.log 
+2025/08/15-19:07:36.802 2ccc Level-0 table #111: started
+2025/08/15-19:07:36.810 2ccc Level-0 table #111: 12677 bytes OK
+2025/08/15-19:07:36.812 2ccc Delete type=0 #107
+2025/08/15-19:07:36.812 2ccc Compacting 4@0 + 1@1 files
+2025/08/15-19:07:36.815 2ccc Generated table #112@0: 78 keys, 12546 bytes
+2025/08/15-19:07:36.815 2ccc Compacted 4@0 + 1@1 files => 12546 bytes
+2025/08/15-19:07:36.816 2ccc compacted to: files[ 0 1 0 0 0 0 0 ]
+2025/08/15-19:07:36.817 2ccc Delete type=2 #99
+2025/08/15-19:07:36.817 2ccc Delete type=2 #102
+2025/08/15-19:07:36.817 2ccc Delete type=2 #105
+2025/08/15-19:07:36.817 2ccc Delete type=2 #108
+2025/08/15-19:07:36.817 2ccc Delete type=2 #111
+2025/08/15-20:38:36.820 2ccc Level-0 table #114: started
+2025/08/15-20:38:36.824 2ccc Level-0 table #114: 12784 bytes OK
+2025/08/15-20:38:36.826 2ccc Delete type=0 #110
